@@ -3,39 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Hero of Gotham - Syed Misbah Ahmed</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            margin: 40px;
-            background-color: rgba(255, 218, 185, 0.3);
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        nav {
-            margin: 20px 0;
-        }
-        nav a {
-            margin-right: 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-    </style>
+    <title>The Hero of Gotham - Syed Misbah</title>
+    <link rel="stylesheet" href="../css/main.css">
 </head>
 <body>
-    <div class="container">
-        <header>
+    <div class="container post">
+        <div id="nav-placeholder"></div>
+        <div class="main-content">
+            <div class="post-top">
+            <p class="back-link"><a href="/musings.html">&larr; Back to Musings</a></p>
+            <header>
             <h1>The Hero of Gotham</h1>
             <p><em>Thursday, July 14, 2016</em></p>
         </header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/writes.html">Blog</a>
-            <a href="/quips.html">Quips</a>
-        </nav>
-        <main>
+            </div>
+            <main>
             <p>Joker is actually the hero in The Dark Knight. Before the Joker, Gotham was a mess. Entire sections of the city were closed off due to madness, organized crime ran rampant, and the majority of important city officials were wildly corrupt. The city even tolerated a renegade vigilante who ran around wearing a rubber suit (Okay, special armor and carbon fiber, but they don't know that).</p>
 
             <p>Along comes the Joker and by the end of a very short time, almost all organized crime was eliminated, many corrupt officials were imprisoned or dead, and the city's Vigilante even went into hiding for 8 years. This was all. part of Joker's masterfully executed plan.</p>
@@ -50,6 +32,14 @@
 
             <p>In the end Gotham is actually clean. It wasn't because of Harvey, who died too soon to do any good, except as a martyr, and it wasn't because of Batman who was ostracized and treated like the criminal such a vigilante truly is for 8 years. Gotham was safe because the Joker had cleaned up the streets. He eliminated the corrupt police, he destroyed organized crime financially, he uplifted Gotham's spirit, and he even got rid of the flying pest that had been corrupting Gotham ever since he declared himself it's protector.</p>
         </main>
+        </div>
     </div>
+    <script>
+        fetch('../nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
 </body>
 </html>

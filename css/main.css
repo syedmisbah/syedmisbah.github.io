@@ -33,6 +33,8 @@ nav {
     width: 150px;
     margin-right: 40px;
     flex-shrink: 0;
+    position: sticky;
+    top: 20px;
 }
 
 nav a {
@@ -116,6 +118,12 @@ blockquote {
         margin-right: 0;
         margin-bottom: 20px;
         text-align: center;
+        position: static;
+    }
+    .post-top {
+        position: static;
+        border-bottom: none;
+        padding: 0;
     }
     nav a {
         display: inline-block;
@@ -132,4 +140,32 @@ blockquote {
         width: 100px;
         height: 100px;
     }
+}
+
+/* Blog post pages */
+.post .main-content {
+    max-width: 720px;
+    overflow: visible; /* allow the sticky header to pin to the viewport */
+}
+
+.post-top {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    z-index: 10;
+}
+
+.post .back-link {
+    margin: 0 0 0.75em 0;
+}
+
+.post-top header {
+    margin: 0;
+}
+
+.post main p {
+    line-height: 1.6;
+    margin-bottom: 1.1em;
 }

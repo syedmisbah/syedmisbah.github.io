@@ -3,39 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Games for the Logitech G27 steering wheel - Syed Misbah Ahmed</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            margin: 40px;
-            background-color: rgba(255, 218, 185, 0.3);
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        nav {
-            margin: 20px 0;
-        }
-        nav a {
-            margin-right: 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-    </style>
+    <title>Games for the Logitech G27 steering wheel - Syed Misbah</title>
+    <link rel="stylesheet" href="../css/main.css">
 </head>
 <body>
-    <div class="container">
-        <header>
+    <div class="container post">
+        <div id="nav-placeholder"></div>
+        <div class="main-content">
+            <div class="post-top">
+            <p class="back-link"><a href="/musings.html">&larr; Back to Musings</a></p>
+            <header>
             <h1>Games for the Logitech G27 steering wheel</h1>
             <p><em>Monday, January 11, 2016</em></p>
         </header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/writes.html">Blog</a>
-            <a href="/quips.html">Quips</a>
-        </nav>
-        <main>
+            </div>
+            <main>
             <p>I will try to be concise & to the point. I will assume that you are serious and want to become a professional. Even if it isn’t so, I have included a mini-review and intro so you can get a hang of what I am trying to say. The games/simulations that you play depend on various factors like your previous experience, genre, your level of interest etc. I would suggest the following simulations. Choose what you like & play. </p>
 
             <h3>For Novices/First Time Users.</h3>
@@ -63,6 +45,14 @@
 
             <p>PS: Google ‘Project C.A.R.S’.</p>
         </main>
+        </div>
     </div>
+    <script>
+        fetch('../nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
 </body>
 </html>

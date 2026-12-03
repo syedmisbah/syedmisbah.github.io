@@ -3,39 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Depression Cherry - Syed Misbah Ahmed</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            margin: 40px;
-            background-color: rgba(255, 218, 185, 0.3);
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        nav {
-            margin: 20px 0;
-        }
-        nav a {
-            margin-right: 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-    </style>
+    <title>Depression Cherry - Syed Misbah</title>
+    <link rel="stylesheet" href="../css/main.css">
 </head>
 <body>
-    <div class="container">
-        <header>
+    <div class="container post">
+        <div id="nav-placeholder"></div>
+        <div class="main-content">
+            <div class="post-top">
+            <p class="back-link"><a href="/musings.html">&larr; Back to Musings</a></p>
+            <header>
             <h1>Depression Cherry</h1>
             <p><em>Friday, December 2, 2016</em></p>
         </header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/writes.html">Blog</a>
-            <a href="/quips.html">Quips</a>
-        </nav>
-        <main>
+            </div>
+            <main>
             <p>Did you ever hear an album that feels like an emotional punch in the gut? Something that squeezes your innards until you want to collapse into a puddle of overwrought, bawling mess on the floor? Sure you have Nick Drake, Elliot Smith, Jeff Buckley, and The Zombies have all done it to me in the past. Songs so overwhelmingly heartfelt and painful you can't help but barely keep it together. Then you see some commercial for the ASPCA on TV and you have to go "get something out of your eye" in the bathroom for a few minutes. I've been there, man. Hell, we've all been there. Beach House have been bringing us dreamy, melancholy, and slightly druggy albums in the key of "sigh" for a few years now. Ever since Devotion, each record has excelled at surpassing the previous one’s grandeur and lamenting nature. Depression Cherry isn't changing the formula, but it has refined their wispy sound to a fine, hazy moan. If you're new to Beach House, don't let all the sappy, sad sack stuff dissuade you from hitting play on their new long player, or any of their albums for that matter. They're pieces of artful beauty.</p>
 
             <p>Alex Scally and Victoria LeGrand form the whole of Beach House, and they work together wonderfully. LeGrand has one of those timeless voices. It's a dark, smoky voice that gives the impression of years of good and bad; stories float within her cadences and lazy delivery. It's a voice that's aged much quicker than LeGrand's merely 34 years. Alex Scally creates these curtains of slow motion revelations in the music, which only accentuates the emotional heft LeGrand delivers. On Depression Cherry, Scally and LeGrand have given us a much needed autumn album. Songs filled with sage advice about love, life, and beyond. The passage of time and getting older is felt on these songs. "Levitation" slowly finds its way into focus like the ocean waves hitting the shore. There's no rushing to any conclusions. There's always a sense of heightened perception in a Beach House song. Like slow motion psychedelia. A giddy calliope carries you on some strange trip, with the gray of reality always in the distance. "Sparks" is the most upbeat song on the album, and possibly in the entire Beach House canon. With the most distorted guitar I've ever heard (or noticed) in a Beach House song, and with the melding of Scally and LeGrand's voices this song almost brings a Medicine vibe to mind. "Space Song" floats along nicely with a great slide guitar, steady bass, and some synth strings. Victoria LeGrand emotes wonderfully as always. This is the kind of song you'd play for someone new to the Beach House world and say "This is what they sound like."</p>
@@ -62,6 +44,14 @@
 
             <p>Depression Cherry is a triumph of mood and emotion. You don't need to know what Victoria LeGrand is singing to be moved by her. There's a certain solace in sad songs. I guess it's knowing that you're not the only one going through it. Depression Cherry is the voice in the abyss telling you you're not alone.</p>
         </main>
+        </div>
     </div>
+    <script>
+        fetch('../nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
 </body>
 </html>

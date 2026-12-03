@@ -3,39 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Piku: Beyond Relationships - Syed Misbah Ahmed</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            margin: 40px;
-            background-color: rgba(255, 218, 185, 0.3);
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        nav {
-            margin: 20px 0;
-        }
-        nav a {
-            margin-right: 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-    </style>
+    <title>Piku: Beyond Relationships - Syed Misbah</title>
+    <link rel="stylesheet" href="../css/main.css">
 </head>
 <body>
-    <div class="container">
-        <header>
+    <div class="container post">
+        <div id="nav-placeholder"></div>
+        <div class="main-content">
+            <div class="post-top">
+            <p class="back-link"><a href="/musings.html">&larr; Back to Musings</a></p>
+            <header>
             <h1>Piku: Beyond Relationships</h1>
             <p><em>Monday, May 18, 2015</em></p>
         </header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/writes.html">Blog</a>
-            <a href="/quips.html">Quips</a>
-        </nav>
-        <main>
+            </div>
+            <main>
             <p>One of the many poignant moments from Piku</p>
 
             <p>With internal assessments just over, my friends and I were looking for a breath of fresh air. And it came in form of Shoojit Sircar’s endearing and pensive drama-comedy ‘Piku’. To be frank, some of us in the gang were planning for Bombay Velvet. And since I don’t like typical Bollywood masala flicks, I decided to go with Piku. And God-oh god, what a sweet surprise it turned out to be. More importantly, it made me reconsider my relationship with my father as well.</p>
@@ -50,6 +32,14 @@
 
             <p>PS: This review will continue in the 2nd part, where I will talk about how it has influenced me and made me reconsider my bond with my father.</p>
         </main>
+        </div>
     </div>
+    <script>
+        fetch('../nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
 </body>
 </html>

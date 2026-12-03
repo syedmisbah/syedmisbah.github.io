@@ -3,39 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thappad - A slap on our faces - Movie review - Syed Misbah Ahmed</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            margin: 40px;
-            background-color: rgba(255, 218, 185, 0.3);
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        nav {
-            margin: 20px 0;
-        }
-        nav a {
-            margin-right: 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-    </style>
+    <title>Thappad - A slap on our faces - Movie review - Syed Misbah</title>
+    <link rel="stylesheet" href="../css/main.css">
 </head>
 <body>
-    <div class="container">
-        <header>
+    <div class="container post">
+        <div id="nav-placeholder"></div>
+        <div class="main-content">
+            <div class="post-top">
+            <p class="back-link"><a href="/musings.html">&larr; Back to Musings</a></p>
+            <header>
             <h1>Thappad - A slap on our faces - Movie review</h1>
             <p><em>Sunday, March 8, 2020</em></p>
         </header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/writes.html">Blog</a>
-            <a href="/quips.html">Quips</a>
-        </nav>
-        <main>
+            </div>
+            <main>
             <p>I return to mainstream blogging after a long hiatus of three years, mostly due to a hectic schedule. This wasn't planned as such, but when the trailer of thappad dropped, I was intrigued. It seemed pretty promising and thought-provoking. And since Taapsee can carry a solo hit on her own, I was looking forward to watching this.</p>
 
             <h3>A worrying phenomenon</h3>
@@ -76,6 +58,14 @@
 
             <p>Let us take some time to thank the women in our lives. And to make the world a better place for them - a world that should have been fair from the get-go.</p>
         </main>
+        </div>
     </div>
+    <script>
+        fetch('../nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
 </body>
 </html>
